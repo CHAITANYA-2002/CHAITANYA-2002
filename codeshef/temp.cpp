@@ -19,11 +19,38 @@
 #define eb emplace_back
 #define f first
 #define s second
-
 using namespace std;
 const int mod = 998244353;
-int main()
+
+int main(int argc, char const *argv[])
 {
+
+    ll t, n,y = 0, x = 1;
+    ll s = 0;
+    cin >> t;
+    while (t--)
+    {
+
+        cin >> n;
+        vector<ll> arr(n);
+
+        for (ll i = 0; i < n; i++)
+        {
+            cin >> arr[i];
+            s += arr[i];
+        }
+
+        while (s > 0)
+        {
+            s -= x;
+           y += 1;
+            x += 1;
+        }
+        if (s < 0)
+            cout <<y - 1 << endl;
+        else
+            cout <<y << endl;
+    }
 
     return 0;
 }
