@@ -22,29 +22,29 @@
 using namespace std;
 const int mod = 998244353;
 
-int main(int argc, char const *argv[])
+int main()
 {
+    // your code goes here
 
-    ll t, n, y = 0, x = 1;
-    ll s = 0;
+    ll t;
     cin >> t;
     while (t--)
     {
-
+        ll n;
         cin >> n;
         vector<ll> arr(n);
-
+        ll s = 0;
         for (ll i = 0; i < n; i++)
         {
             cin >> arr[i];
             s += arr[i];
         }
-
+        ll x = 1, y = 0;
         while (s > 0)
         {
-            s -= x;
-            y += 1;
-            x += 1;
+            s = s - x;
+            y++;
+            x++;
         }
         if (s < 0)
             cout << y - 1 << endl;
