@@ -21,25 +21,27 @@
 #define s second
 using namespace std;
 const int mod = 998244353;
+void solve()
+{
+    int t;
+    cin >> t;
+    while (t--)
+    {
+        int n1, n2;
+        cin >> n1 >> n2;
+        int x = n2 / n1;
+        int y = n2 % n1;
+
+        if (y == 0)
+            cout << x - 1;
+        else
+            cout << x;
+        cout << endl;
+    }
+}
+
 int main(int argc, char const *argv[])
 {
-    int x;
-    string s;
-    cin >> s;
-    int n = s.length();
-
-    for (int i = 0; i < n; i++)
-    {
-        for (int j = i + 1; j < n; j++)
-        {
-            x = (s[i]) * 10 + (s[j]);
-            if (x % 25 == 0)
-            {
-                cout << "yes" << endl;
-            }
-            else
-                cout << "no" << endl;
-        }
-    }
+    solve();
     return 0;
 }
