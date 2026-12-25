@@ -356,17 +356,16 @@ Published in the Indian Patent Journal, March 2026.
 
 ## GitHub Stats
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/art/year-night.svg"><img src="profile/art/year-day.svg" width="100%" align="top" alt="612 contributions from December 2025 to December 2026, drawn as the windows of the Hawa Mahal"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CHAITANYA-2002/CHAITANYA-2002/output/year-night.svg"><img src="https://raw.githubusercontent.com/CHAITANYA-2002/CHAITANYA-2002/output/year-day.svg" width="100%" align="top" alt="My last year of GitHub contributions, drawn as the windows of the Hawa Mahal"></picture></p>
 
-<div align="center">
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CHAITANYA-2002/CHAITANYA-2002/output/stats-night.svg"><img src="https://raw.githubusercontent.com/CHAITANYA-2002/CHAITANYA-2002/output/stats-day.svg" width="400" align="top" alt="GitHub stats: commits, pull requests and merge rate"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CHAITANYA-2002/CHAITANYA-2002/output/languages-night.svg"><img src="https://raw.githubusercontent.com/CHAITANYA-2002/CHAITANYA-2002/output/languages-day.svg" width="400" align="top" alt="Most used languages"></picture>
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CHAITANYA-2002&show_icons=true&hide_rank=true&hide=stars,issues,contribs&show=prs_merged,prs_merged_percentage&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CHAITANYA-2002/CHAITANYA-2002/output/streak-night.svg"><img src="https://raw.githubusercontent.com/CHAITANYA-2002/CHAITANYA-2002/output/streak-day.svg" width="100%" align="top" alt="Total contributions, current streak and longest streak"></picture></p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CHAITANYA-2002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=CHAITANYA-2002&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF)
-
-</div>
+<p align="center"><sub>These numbers refresh from GitHub every hour.</sub></p>
 
 ---
 
