@@ -28,7 +28,7 @@ export function hero(t) {
 ${chhatri(700, 366, 0.72, t)}${chhatri(1120, 368, 1.05, t)}${chhatri(860, 366, 0.72, t)}
 ${kite(884, 74, 0.95, '#D8362F', '#F6C65B', 1, 'q50 120-22 212')}${kite(700, 196, 0.6, '#1F7A78', '#FFF1DC', 2, 'q26 50 0 96')}${kite(1132, 176, 0.62, '#E0923A', '#7A2D6B', 3, 'q-30 60-14 92')}
 ${text('Chaitanya Khurana', 56, 132, { size: 82, font: 'sign', fill: t.ink })}
-${text('I build software for the shops on this street,', 60, 184, { size: 30, fill: t.ink })}
-${text('and for whoever opens one next.', 60, 222, { size: 30, fill: t.ink })}
+${text('AI Engineer & Data Scientist', 60, 186, { size: 35, font: 'bold', fill: t.ink })}
+${text('From client brief to deployed product. Jaipur, India.', 60, 224, { size: 26, fill: t.ink })}
 ${parapet(t)}`;
 }
