@@ -20,9 +20,38 @@
 
 ## About Me
 
-I am a **Technical Product Manager and AI Engineer** who enjoys building useful products from the first problem statement through release. My work sits at the intersection of product thinking, machine learning, full-stack development, QA discipline, and cloud deployment.
+### I turn a client's problem into software their team can use every day.
 
-I have three years of experience taking work from raw data to a deployed product. As a freelancer I run each project single-handedly, from client discovery and requirements to build, testing, deployment and handover, across fintech, healthcare, legal, travel and retail.
+I've spent three years taking work from raw data to a deployed product. As a freelancer I do it single-handedly: I talk to the client, write the requirements, build the model and the app, test it, put it live and hand it over. My work covers fintech, healthcare, legal, travel and retail.
+
+It includes a front desk that books and phones a clinic's patients, and a legal reviewer that never sends a document off the lawyer's laptop. Before that, at Aru Technologies, my credit-risk model cut loan defaults by 20%.
+
+### Straight From the Products
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://chaitanyakhurana.com/work/aria-frontdesk"><img src="profile/shots/aria.jpg" width="100%" alt="Aria, a screenshot of the product"></a><br><b><a href="https://chaitanyakhurana.com/work/aria-frontdesk">Aria</a></b><br><sub>Answers, books and reminds a clinic's patients</sub></td>
+<td width="33%" valign="top"><a href="https://chaitanyakhurana.com/work/briefcase"><img src="profile/shots/briefcase.jpg" width="100%" alt="Briefcase, a screenshot of the product"></a><br><b><a href="https://chaitanyakhurana.com/work/briefcase">Briefcase</a></b><br><sub>Finds the risky clause and quotes the exact words</sub></td>
+<td width="33%" valign="top"><a href="https://chaitanyakhurana.com/work/flowops-sdr"><img src="profile/shots/flowops.jpg" width="100%" alt="FlowOps, a screenshot of the product"></a><br><b><a href="https://chaitanyakhurana.com/work/flowops-sdr">FlowOps</a></b><br><sub>Runs 11 checks, then waits for a person to approve</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://chaitanyakhurana.com/work/ipo-predictor"><img src="profile/shots/ipo.jpg" width="100%" alt="Primary Desk, a screenshot of the product"></a><br><b><a href="https://chaitanyakhurana.com/work/ipo-predictor">Primary Desk</a></b><br><sub>Says subscribe or avoid before an IPO lists</sub></td>
+<td width="33%" valign="top"><a href="https://chaitanyakhurana.com/work/interviewly"><img src="profile/shots/interviewly.jpg" width="100%" alt="Interviewly, a screenshot of the product"></a><br><b><a href="https://chaitanyakhurana.com/work/interviewly">Interviewly</a></b><br><sub>Interviews you, then shows evidence for every score</sub></td>
+<td width="33%" valign="top"><a href="https://chaitanyakhurana.com/work/hum-ai-interior"><img src="profile/shots/humorah.jpg" width="100%" alt="Humorah, a screenshot of the product"></a><br><b><a href="https://chaitanyakhurana.com/work/hum-ai-interior">Humorah</a></b><br><sub>Redesigns your room with furniture you can buy</sub></td>
+</tr>
+</table>
+
+Each picture opens the full story: the problem, the hard part and the result.
+
+### Results You Can Check
+
+I test my models against the simplest alternative, and the code is public: [loan scoring](https://github.com/CHAITANYA-2002/credit-decision-engine), [IPO predictor](<https://github.com/CHAITANYA-2002/imarticus/tree/main/imarticus%20projects/ML/ipo-listing-predictor>) and [laundering triage](<https://github.com/CHAITANYA-2002/imarticus/tree/main/imarticus%20projects/capstone%20-powerbi/blog>).
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/art/results-night.svg"><img src="profile/art/results-day.svg" width="100%" alt="Loan defaulters caught: my model 81%, logistic regression 59%, on synthetic borrowers at the same precision. IPO backtest expected profit, 202 IPOs from 2024 to 2026: following my model 30,588 rupees, applying to every IPO 24,506 rupees. In 5.08 million synthetic payments, ACH is 87% of laundering but 12% of all payments."></picture></p>
+
+### A Little More About Me
+
+I am a **Technical Product Manager and AI Engineer** who enjoys building useful products from the first problem statement through release. My work sits at the intersection of product thinking, machine learning, full-stack development, QA discipline, and cloud deployment.
 
 ```typescript
 const chaitanya = {
@@ -107,7 +136,7 @@ Aria, Rasoi, Mahina and FlowOps run on made-up sample data, so press anything. B
 
 | Question | What I found |
 |:--|:--|
-| **[Will this IPO jump on listing day?](https://github.com/CHAITANYA-2002/imarticus/tree/main/imarticus%20projects/ML/ipo-listing-predictor)** | Following the model's calls made ₹30,588 in a backtest. Applying to every IPO made ₹24,506. |
+| **[Will this IPO jump on listing day?](https://github.com/CHAITANYA-2002/imarticus/tree/main/imarticus%20projects/ML/ipo-listing-predictor)** | In a 2024 to 2026 backtest, following the model had an expected profit of ₹30,588. Applying to every IPO had ₹24,506. |
 | **[Which 500 payments should an anti-laundering team open first?](https://github.com/CHAITANYA-2002/imarticus/tree/main/imarticus%20projects/capstone%20-powerbi/blog)** | In 5.08 million synthetic payments, ACH was 12% of the volume and 87% of the laundering. |
 | **[Who will default on a loan?](https://github.com/CHAITANYA-2002/credit-decision-engine)** | At the same precision, gradient boosting caught 81% of defaulters and logistic regression 59%. Synthetic borrowers. |
 | **[What makes a Formula 1 champion?](https://f1-what-makes-a-champion.streamlit.app/)** | A 14-table SQL case study with a live dashboard. |
