@@ -52,13 +52,15 @@ ${books(228, ['#1F4E5F', '#8A5A22', '#7A1F2B', '#30365E'])}<rect x="30" y="228" 
 <path d="M222 224v-9h16v9" fill="none" stroke="#17324F" stroke-width="4"/><rect x="212" y="223" width="38" height="42" rx="4" fill="#2C7A78"/><path d="M212 236h38M212 251h38" stroke="#17514F" stroke-width="3"/>`,
   },
   {
-    file: 'mahina', name: 'Mahina', trade: 'the revenue passbook', board: '#7A4A10',
+    file: 'accrova', name: 'Accrova', trade: 'revenue and customers', board: '#7A4A10',
     wallDay: '#D9E3C4', wallNight: '#A8A262',
-    css: `.l{stroke-dasharray:60;animation:l 8s infinite}@keyframes l{0%,5%{stroke-dashoffset:60}20%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:60}}`,
-    scene: () => `<g stroke="#4E6B3C" stroke-width="5" opacity=".55">${range(11).map((i) => `<path d="M${40 + i * 22} 120v136"/>`).join('')}<path d="M30 160h240M30 250h240"/></g>
-<rect x="30" y="256" width="240" height="50" fill="#7B4A2B"/><rect x="30" y="254" width="240" height="7" fill="#A66A3D"/>
-<path d="M66 176q42-12 82 4 40-16 82-4v76q-42-12-82 4-40-16-82-4z" fill="#9E2B2B"/><path d="M72 172q40-11 76 5v74q-36-16-76-5z" fill="#FFF8EA"/><path d="M224 172q-40-11-76 5v74q36-16 76-5z" fill="#FDF0D8"/>
-<g fill="none" stroke-width="4" stroke-linecap="round">${range(4).map((i) => `<path class="l" style="animation-delay:${(i * 0.7 - 6).toFixed(2)}s" d="M82 ${186 + i * 14}q28-6 54 3" stroke="#30365E"/><path class="l" style="animation-delay:${(i * 0.7 - 5.65).toFixed(2)}s" d="M160 ${189 + i * 14}q28-9 54-3" stroke="${i === 2 ? '#C0322F' : '#2F7D4F'}"/>`).join('')}</g>
-${[[48, 4], [236, 6], [256, 3]].map(([x, n]) => range(n).map((i) => `<ellipse cx="${x}" cy="${252 - i * 7}" rx="12" ry="5" fill="#F2B632" stroke="#A66B12" stroke-width="1.5"/>`).join('')).join('')}`,
+    css: `.c{transform-origin:0 236px;animation:c 8s ease-out infinite}@keyframes c{0%{transform:scaleY(.15)}14%,92%{transform:none}100%{transform:scaleY(.15)}}`,
+    scene: () => `<g stroke="#4E6B3C" stroke-width="5" opacity=".35">${range(11).map((i) => `<path d="M${40 + i * 22} 120v136"/>`).join('')}</g>
+<rect x="30" y="262" width="240" height="44" fill="#7B4A2B"/><rect x="30" y="260" width="240" height="7" fill="#A66A3D"/>
+<path d="M138 246h24v14h-24z" fill="#2B2024"/><path d="M118 261h64" stroke="#2B2024" stroke-width="6" stroke-linecap="round"/>
+<rect x="76" y="148" width="148" height="100" rx="7" fill="#2B2024"/><rect x="83" y="155" width="134" height="86" rx="2" fill="#FFF8EA"/>
+<path d="M91 166h44M91 176h28" stroke="#30365E" stroke-width="4.5" stroke-linecap="round"/><rect x="178" y="162" width="31" height="15" rx="7.5" fill="#2F7D4F"/><path d="M186 172l5-5 4 3 6-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+${[16, 21, 19, 27, 33, 40, 47].map((h, i) => `<rect class="c" style="animation-delay:${(i * 0.09 - 6).toFixed(2)}s" x="${92 + i * 17}" y="${236 - h}" width="12" height="${h}" rx="1.5" fill="${i === 6 ? '#C2512E' : '#5E9C76'}"/>`).join('')}
+${[[52, 4], [244, 6]].map(([x, n]) => range(n).map((i) => `<ellipse cx="${x}" cy="${257 - i * 7}" rx="12" ry="5" fill="#F2B632" stroke="#A66B12" stroke-width="1.5"/>`).join('')).join('')}`,
   },
 ];
