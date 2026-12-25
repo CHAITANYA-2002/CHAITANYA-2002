@@ -3,11 +3,11 @@ import { text } from './text.mjs';
 
 export const ARCH = 'M34 300V186A21 21 0 0 1 54 156A24 24 0 0 1 84 134A24 24 0 0 1 118 121Q142 119 150 102Q158 119 182 121A24 24 0 0 1 216 134A24 24 0 0 1 246 156A21 21 0 0 1 266 186V300Z';
 
-const flower = (x, y, r, fill) => `<g transform="translate(${x} ${y})" fill="${fill}">${range(6)
+export const flower = (x, y, r, fill) => `<g transform="translate(${x} ${y})" fill="${fill}">${range(6)
   .map((i) => `<ellipse cy="${-r * 0.6}" rx="${r * 0.26}" ry="${r * 0.46}" transform="rotate(${i * 60})"/>`).join('')}<circle r="${r * 0.2}"/></g>`;
 
-const jaali = (t) => `<rect y="286" width="300" height="44" fill="${t.wallDark}"/><rect y="286" width="300" height="5" fill="${t.trim}"/><rect y="323" width="300" height="7" fill="${t.trim}" opacity=".85"/>
-${range(15).map((i) => `<path d="M${i * 20 + 10} 294l8 13-8 13-8-13z" fill="none" stroke="${t.trim}" stroke-width="2" opacity=".7"/>`).join('')}`;
+export const jaali = (t, w = 300) => `<rect y="286" width="${w}" height="44" fill="${t.wallDark}"/><rect y="286" width="${w}" height="5" fill="${t.trim}"/><rect y="323" width="${w}" height="7" fill="${t.trim}" opacity=".85"/>
+${range(w / 20).map((i) => `<path d="M${i * 20 + 10} 294l8 13-8 13-8-13z" fill="none" stroke="${t.trim}" stroke-width="2" opacity=".7"/>`).join('')}`;
 
 const steps = (t) => `<rect y="300" width="300" height="30" fill="${t.floor}"/><rect x="22" y="300" width="256" height="13" fill="${t.trim}" opacity="${t.night ? 0.45 : 0.8}"/><rect x="10" y="315" width="280" height="15" fill="${t.trim}" opacity="${t.night ? 0.28 : 0.55}"/>`;
 

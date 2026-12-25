@@ -5,6 +5,7 @@ import { THEMES, svg } from './lib/theme.mjs';
 import { shopFront } from './lib/facade.mjs';
 import { upperShops } from './lib/shops-upper.mjs';
 import { groundShops } from './lib/shops-ground.mjs';
+import { landmarks, landmarkFront } from './lib/landmarks.mjs';
 import { hero, heroCss } from './lib/hero.mjs';
 import { road, roadCss } from './lib/road.mjs';
 import { palace, palaceCss } from './lib/palace.mjs';
@@ -19,6 +20,9 @@ for (const [name, t] of Object.entries(THEMES)) {
   save(`hero-${name}.svg`, svg(1200, 400, 'Chaitanya Khurana', heroCss, hero(t)));
   save(`road-${name}.svg`, svg(1200, 120, 'The road outside the shops', roadCss, road(t)));
   save(`year-${name}.svg`, svg(1200, 440, 'A year of GitHub contributions as palace windows', palaceCss, palace(calendar, t)));
+  for (const site of landmarks) {
+    save(`${site.file}-${name}.svg`, svg(600, 330, site.name, site.css + lampCss, landmarkFront(site, t)));
+  }
   for (const shop of [...upperShops, ...groundShops]) {
     save(`${shop.file}-${name}.svg`, svg(300, 330, shop.name, shop.css + lampCss, shopFront(shop, t)));
   }
