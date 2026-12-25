@@ -1,0 +1,38 @@
+name: Checks
+
+on:
+  pull_request:
+    branches: [develop, staging, main]
+
+permissions:
+  contents: read
+
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: profile/package-lock.json
+      - run: npm ci --ignore-scripts
+        working-directory: profile
+      - run: npm test
+        working-directory: profile
+      - name: Pictures match the code that draws them
+        working-directory: profile
+        run: |
+          npm run build
+          test -z "$(git status --porcelain -- art)" || { git status --short -- art; exit 1; }
+      - name: Every picture in the README exists
+        run: |
+          missing=0
+          for file in $(grep -oE '"profile/[^"]+\.(svg|jpg|png)"' README.md | tr -d '"' | sort -u); do
+            [ -f "$file" ] || { echo "Missing: $file"; missing=1; }
+          done
+          exit "$missing"
