@@ -360,7 +360,7 @@ Published in the Indian Patent Journal, March 2026.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CHAITANYA-2002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CHAITANYA-2002&show_icons=true&hide_rank=true&show=prs_merged,prs_merged_percentage&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CHAITANYA-2002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF)
 
