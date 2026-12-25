@@ -1,0 +1,12 @@
+{
+  "name": "profile-bazaar",
+  "private": true,
+  "type": "module",
+  "description": "Draws the pictures used in the profile README",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": {
+    "@fontsource/mukta": "^5.0.0",
+    "@fontsource/yatra-one": "^5.0.0",
+    "opentype.js": "^1.3.4"
+  }
+}
